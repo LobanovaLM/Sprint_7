@@ -28,100 +28,109 @@ class TestOrdersList:
         assert isinstance(response_json["orders"], list)
     
     @allure.title("Заказ содержит поле id")
-    def test_order_has_id_field(self, get_first_order):
+    def test_order_has_id_field(self):
         """Проверка наличия поля id в заказе"""
-        first_order = get_first_order
-        assert "id" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "id" in first_order[0]
     
     @allure.title("Заказ содержит поле courierId")
-    def test_order_has_courier_id_field(self, get_first_order):
+    def test_order_has_courier_id_field(self):
         """Проверка наличия поля courierId в заказе"""
-        first_order = get_first_order
-        assert "courierId" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "courierId" in first_order[0]
     
     @allure.title("Заказ содержит поле firstName")
-    def test_order_has_first_name_field(self, get_first_order):
+    def test_order_has_first_name_field(self):
         """Проверка наличия поля firstName в заказе"""
-        first_order = get_first_order
-        assert "firstName" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "firstName" in first_order[0]
     
     @allure.title("Заказ содержит поле lastName")
-    def test_order_has_last_name_field(self, get_first_order):
+    def test_order_has_last_name_field(self):
         """Проверка наличия поля lastName в заказе"""
-        first_order = get_first_order
-        assert "lastName" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "lastName" in first_order[0]
     
     @allure.title("Заказ содержит поле address")
-    def test_order_has_address_field(self, get_first_order):
+    def test_order_has_address_field(self):
         """Проверка наличия поля address в заказе"""
-        first_order = get_first_order
-        assert "address" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "address" in first_order[0]
     
     @allure.title("Заказ содержит поле metroStation")
-    def test_order_has_metro_station_field(self, get_first_order):
+    def test_order_has_metro_station_field(self):
         """Проверка наличия поля metroStation в заказе"""
-        first_order = get_first_order
-        assert "metroStation" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "metroStation" in first_order[0]
     
     @allure.title("Заказ содержит поле phone")
-    def test_order_has_phone_field(self, get_first_order):
+    def test_order_has_phone_field(self):
         """Проверка наличия поля phone в заказе"""
-        first_order = get_first_order
-        assert "phone" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "phone" in first_order[0]
     
     @allure.title("Заказ содержит поле rentTime")
-    def test_order_has_rent_time_field(self, get_first_order):
+    def test_order_has_rent_time_field(self):
         """Проверка наличия поля rentTime в заказе"""
-        first_order = get_first_order
-        assert "rentTime" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "rentTime" in first_order[0]
     
     @allure.title("Заказ содержит поле deliveryDate")
-    def test_order_has_delivery_date_field(self, get_first_order):
+    def test_order_has_delivery_date_field(self):
         """Проверка наличия поля deliveryDate в заказе"""
-        first_order = get_first_order
-        assert "deliveryDate" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "deliveryDate" in first_order[0]
     
     @allure.title("Заказ содержит поле track")
-    def test_order_has_track_field(self, get_first_order):
+    def test_order_has_track_field(self):
         """Проверка наличия поля track в заказе"""
-        first_order = get_first_order
-        assert "track" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "track" in first_order[0]
     
     @allure.title("Заказ содержит поле status")
-    def test_order_has_status_field(self, get_first_order):
+    def test_order_has_status_field(self):
         """Проверка наличия поля status в заказе"""
-        first_order = get_first_order
-        assert "status" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "status" in first_order[0]
     
     @allure.title("Заказ содержит поле color")
-    def test_order_has_color_field(self, get_first_order):
+    def test_order_has_color_field(self):
         """Проверка наличия поля color в заказе"""
-        first_order = get_first_order
-        assert "color" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "color" in first_order[0]
     
     @allure.title("Заказ содержит поле comment")
-    def test_order_has_comment_field(self, get_first_order):
+    def test_order_has_comment_field(self):
         """Проверка наличия поля comment в заказе"""
-        first_order = get_first_order
-        assert "comment" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "comment" in first_order[0]
     
     @allure.title("Заказ содержит поле createdAt")
-    def test_order_has_created_at_field(self, get_first_order):
+    def test_order_has_created_at_field(self):
         """Проверка наличия поля createdAt в заказе"""
-        first_order = get_first_order
-        assert "createdAt" in first_order
+        response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
+        first_order = response.json()["orders"]
+        assert "createdAt" in first_order[0]
     
     @allure.title("Заказ содержит поле updatedAt")
-    def test_order_has_updated_at_field(self, get_first_order):
+    def test_order_has_updated_at_field(self):
         """Проверка наличия поля updatedAt в заказе"""
-        first_order = get_first_order
-        assert "updatedAt" in first_order
-
-    @allure.title("Запрос с limit=1 возвращает статус 200")
-    def test_orders_list_limit_1_status(self):
-        """Проверка статуса при limit=1"""
         response = requests.get(f"{BASE_URL}/orders", params={"limit": 1})
-        assert response.status_code == 200
+        first_order = response.json()["orders"]
+        assert "updatedAt" in first_order[0]
     
     @allure.title("Запрос с limit=1 возвращает не более 1 заказа")
     def test_orders_list_limit_1_count(self):
@@ -130,13 +139,7 @@ class TestOrdersList:
         assert response.status_code == 200
         orders = response.json()["orders"]
         assert len(orders) <= 1
-    
-    @allure.title("Запрос с limit=5 возвращает статус 200")
-    def test_orders_list_limit_5_status(self):
-        """Проверка статуса при limit=5"""
-        response = requests.get(f"{BASE_URL}/orders", params={"limit": 5})
-        assert response.status_code == 200
-    
+
     @allure.title("Запрос с limit=5 возвращает не более 5 заказов")
     def test_orders_list_limit_5_count(self):
         """Проверка количества заказов при limit=5"""
@@ -144,13 +147,7 @@ class TestOrdersList:
         assert response.status_code == 200
         orders = response.json()["orders"]
         assert len(orders) <= 5
-    
-    @allure.title("Запрос с limit=10 возвращает статус 200")
-    def test_orders_list_limit_10_status(self):
-        """Проверка статуса при limit=10"""
-        response = requests.get(f"{BASE_URL}/orders", params={"limit": 10})
-        assert response.status_code == 200
-    
+
     @allure.title("Запрос с limit=10 возвращает не более 10 заказов")
     def test_orders_list_limit_10_count(self):
         """Проверка количества заказов при limit=10"""
